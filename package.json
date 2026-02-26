@@ -1,0 +1,36 @@
+{
+  "name": "rutrail_frontend",
+  "version": "1.0.0",
+  "description": "Единая платформа для любителей походов, хайкинга, трекинга.",
+  "author": "",
+  "license": "ISC",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.8",
+    "@mui/material": "^7.3.8",
+    "@reduxjs/toolkit": "^2.11.2",
+    "formik": "^2.4.9",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-redux": "^9.2.0",
+    "react-router": "^7.13.1",
+    "yup": "^1.7.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.1",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react-swc": "^4.2.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  }
+}
